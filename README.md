@@ -1,0 +1,1 @@
+https://www.kaggle.com/code/victorwillianpr/gemini-2-0-flash-api-bbc-article-classification / https://www.kaggle.com/code/victorwillianpr/gemma-2b-it-bbc-article-classification / https://www.kaggle.com/code/victorwillianpr/mistra-7b-bbc-article-classification
